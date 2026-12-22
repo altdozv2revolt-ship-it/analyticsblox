@@ -1,0 +1,11 @@
+MODELO — adapte e publique antes de ativar a coleta.
+
+O site utiliza o CodeNexus Analytics para registrar dados técnicos de navegação, como páginas acessadas, identificador aleatório de sessão, tipo de dispositivo e navegador. O script de Analytics não lê campos de formulário, senhas, mensagens, arquivos ou comprovantes.
+
+Quando uma solicitação é enviada, o site pode registrar o nick Roblox, a fruta escolhida, um avatar público opcional e um protocolo para administrar a solicitação. Esses dados são separados dos eventos anônimos de navegação e ficam disponíveis apenas a administradores autorizados.
+
+Finalidade: medir o funcionamento do site e administrar solicitações enviadas voluntariamente.
+Retenção: informe os prazos efetivamente configurados para eventos e solicitações.
+Contato: informe aqui o canal de contato do responsável pelo site.
+
+Este é um modelo e precisa ser revisado pelo responsável pelo site conforme a operação real e a legislação aplicável antes da publicação.
